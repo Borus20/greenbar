@@ -61,4 +61,4 @@ npm test         # compares 300 random tables with Python's csv module and the E
 npm run engine   # Rust to WebAssembly, needs rustc with the wasm32-unknown-unknown target
 ```
 
-All rights reserved.
+All rights reserved. See [LICENSE](LICENSE).
