@@ -4,8 +4,12 @@ Opens CSV files that are too long for Excel, which stops at 1,048,576 rows. Gree
 in the browser: sorts, filters and summarises them, and saves the part you need as an Excel file. The file
 never leaves the computer.
 
+![A million taxi rides in Greenbar, with the statistics of the fare column](docs/rows.webp)
+
 The engine is Rust compiled to WebAssembly, without crates and without a bindings generator, in one 260 kB
 file. The page is TypeScript without a framework.
+
+![Number of rides for each hour of the day](docs/summary.webp)
 
 ## What it does
 
